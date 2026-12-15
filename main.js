@@ -1,0 +1,1 @@
+// Small progressive enhancement: collapse mobile navigation after choosing a section.\ndocument.querySelectorAll('.navbar .nav-link').forEach(link=>link.addEventListener('click',()=>{const nav=document.querySelector('#nav');if(nav&&nav.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(nav).hide();}));\n
